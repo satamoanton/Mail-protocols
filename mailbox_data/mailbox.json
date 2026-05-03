@@ -1,0 +1,119 @@
+{
+  "testuser@example.com": {
+    "password": "password",
+    "messages": [
+      {
+        "id": 1,
+        "from": "sender@example.com",
+        "to": "testuser@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: testuser@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-04-13T13:54:41.411247",
+        "deleted": false
+      }
+    ]
+  },
+  "user@example.com": {
+    "password": "password",
+    "messages": []
+  },
+  "admin@example.com": {
+    "password": "admin123",
+    "messages": []
+  },
+  "recipient@example.com": {
+    "password": "default_password",
+    "messages": [
+      {
+        "id": 1,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:11:06.546660",
+        "deleted": false
+      },
+      {
+        "id": 2,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:12:22.350414",
+        "deleted": false
+      },
+      {
+        "id": 3,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:16:28.317979",
+        "deleted": false
+      },
+      {
+        "id": 4,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:26:55.097466",
+        "deleted": false
+      },
+      {
+        "id": 5,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:34:54.496575",
+        "deleted": false
+      },
+      {
+        "id": 6,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:39:13.616814",
+        "deleted": false
+      },
+      {
+        "id": 7,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:41:58.764187",
+        "deleted": false
+      },
+      {
+        "id": 8,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:46:01.086963",
+        "deleted": false
+      },
+      {
+        "id": 9,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:48:43.350757",
+        "deleted": false
+      },
+      {
+        "id": 10,
+        "from": "sender@example.com",
+        "to": "recipient@example.com",
+        "subject": "Test Email",
+        "body": "Subject: Test Email\nFrom: sender@example.com\nTo: recipient@example.com\nHello,\nThis is a test email.",
+        "timestamp": "2026-05-03T16:54:27.083730",
+        "deleted": false
+      }
+    ]
+  }
+}
